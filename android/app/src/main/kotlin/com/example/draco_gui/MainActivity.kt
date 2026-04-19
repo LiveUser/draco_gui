@@ -1,0 +1,5 @@
+package com.example.draco_gui
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
